@@ -1,0 +1,189 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+}
+
+header {
+    border-bottom: 2px solid #000000;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    text-align: center;
+    margin: 0;
+}
+
+nav {
+    text-align: center;
+    margin-top: 10px;
+}
+
+nav a {
+    color: #0000ff;
+    text-decoration: none;
+    padding: 5px 15px;
+    margin: 0 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav a.active {
+    background-color: #0000ff;
+    color: #ffffff;
+}
+
+nav a:hover {
+    background-color: #e6e6ff;
+}
+
+main {
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+#setup-section h2, #attendance-progress h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.selectors {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+select {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #0000ff;
+    color: #ffffff;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #0000cc;
+}
+
+.hidden {
+    display: none;
+}
+
+#qr-reader {
+    width: 100%;
+    max-width: 500px;
+    margin: 20px auto;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+}
+
+#scan-result {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    min-height: 25px;
+}
+
+.result-success {
+    color: #0000ff;
+}
+
+.result-error {
+    color: #ff0000;
+}
+
+footer#attendance-progress {
+    margin-top: 20px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+#progress-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.student-card {
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    border: 1px solid #000;
+}
+
+.student-card.present {
+    background-color: #e6ffe6;
+    border-color: #009900;
+}
+
+.student-card.absent {
+    background-color: #ffe6e6;
+    border-color: #ff0000;
+}
+
+.student-card p {
+    margin: 5px 0;
+}
+
+#save-attendance-btn {
+    background-color: #ff0000;
+    margin-top: 20px;
+}
+
+#save-attendance-btn:hover {
+    background-color: #cc0000;
+}
+
+/* History Page */
+#history-list .record {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+#history-list h3 {
+    margin-top: 0;
+    color: #0000ff;
+}
+
+#history-list .student-list p {
+    margin: 4px 0;
+}
+
+#history-list .student-list .present {
+    color: #006400;
+}
+
+#history-list .student-list .absent {
+    color: #8b0000;
+}

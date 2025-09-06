@@ -1,0 +1,37 @@
+[
+  {
+    "schoolId": "SCH001",
+    "class": "10",
+    "section": "A",
+    "roll": "01",
+    "name": "John Doe"
+  },
+  {
+    "schoolId": "SCH001",
+    "class": "10",
+    "section": "A",
+    "roll": "02",
+    "name": "Jane Smith"
+  },
+  {
+    "schoolId": "SCH001",
+    "class": "10",
+    "section": "B",
+    "roll": "01",
+    "name": "Peter Jones"
+  },
+  {
+    "schoolId": "SCH001",
+    "class": "11",
+    "section": "A",
+    "roll": "01",
+    "name": "Alice Williams"
+  },
+  {
+    "schoolId": "SCH001",
+    "class": "10",
+    "section": "A",
+    "roll": "03",
+    "name": "Sam Brown"
+  }
+]

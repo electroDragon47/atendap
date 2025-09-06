@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Attendance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>QR Code Attendance System</h1>
+            <nav>
+                <a href="index.html" class="active">Home</a>
+                <a href="history.html">History</a>
+            </nav>
+        </header>
+
+        <main>
+            <div id="setup-section">
+                <h2>Select Class and Section</h2>
+                <div class="selectors">
+                    <select id="class-selector">
+                        <option value="">Select Class</option>
+                    </select>
+                    <select id="section-selector">
+                        <option value="">Select Section</option>
+                    </select>
+                </div>
+                <button id="start-attendance-btn">Start Attendance</button>
+            </div>
+
+            <div id="scanner-section" class="hidden">
+                <div id="qr-reader"></div>
+                <div id="scan-result"></div>
+                <button id="save-attendance-btn" class="hidden">Save Attendance</button>
+            </div>
+        </main>
+
+        <footer id="attendance-progress" class="hidden">
+            <h2>Attendance Progress</h2>
+            <div id="progress-list"></div>
+        </footer>
+    </div>
+
+    <script src="lib/html5-qrcode.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
